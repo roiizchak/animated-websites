@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oster Master Series — Blend Without Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. Loader -->
+  <div id="loader">
+    <div class="loader-brand">OSTER</div>
+    <div id="loader-track">
+      <div id="loader-bar"></div>
+    </div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- 2. Fixed Header -->
+  <header class="site-header">
+    <nav>
+      <a href="#" class="nav-logo">OSTER</a>
+      <div class="nav-links">
+        <a href="#">Master Series</a>
+        <a href="#">Features</a>
+        <a href="#">Specs</a>
+        <a href="#" class="nav-cta">Shop Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 3. Hero (standalone 100vh) -->
+  <section class="hero-standalone">
+    <div class="hero-content">
+      <span class="section-label">MASTER SERIES</span>
+      <h1 class="hero-heading">
+        <span class="word">Blend</span>
+        <span class="word">Without</span>
+        <span class="word">Limits</span>
+      </h1>
+      <p class="hero-tagline">Professional power. Refined precision.<br>The Oster Master Series.</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 4. Canvas (fixed, full viewport) -->
+  <div class="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- 5. Dark Overlay -->
+  <div id="dark-overlay"></div>
+
+  <!-- 6. Marquee -->
+  <div class="marquee-wrap" data-scroll-speed="-25">
+    <div class="marquee-text">MASTER SERIES &mdash; PROFESSIONAL BLENDING &mdash; MASTER SERIES &mdash; PROFESSIONAL BLENDING &mdash; MASTER SERIES &mdash; PROFESSIONAL BLENDING &mdash;</div>
+  </div>
+
+  <!-- 7. Scroll Container -->
+  <div id="scroll-container">
+
+    <!-- Section 1: Power -->
+    <section class="scroll-section section-content align-left"
+             data-enter="22" data-leave="36" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">001 / POWER</span>
+        <h2 class="section-heading">900 Watts of<br>Crushing Force</h2>
+        <p class="section-body">The Master Series motor pulverizes ice, frozen fruit, and fibrous vegetables into silk-smooth results. No chunks. No compromise. Just effortless power every time you press the button.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Precision -->
+    <section class="scroll-section section-content align-left"
+             data-enter="37" data-leave="51" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">002 / PRECISION</span>
+        <h2 class="section-heading">Five Speeds.<br>Total Control.</h2>
+        <p class="section-body">From gentle stir to full-throttle pulse, the variable speed dial and three pre-programmed settings let you craft everything from chunky salsas to velvety soups with a single turn.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Craft -->
+    <section class="scroll-section section-content align-left"
+             data-enter="52" data-leave="66" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">003 / CRAFT</span>
+        <h2 class="section-heading">Brushed Steel.<br>Built to Last.</h2>
+        <p class="section-body">Die-cast metal base. Borosilicate glass pitcher. Stainless steel blade assembly. Every material chosen for performance and longevity, not planned obsolescence.</p>
+      </div>
+    </section>
+
+    <!-- Section 4: Stats -->
+    <section class="scroll-section section-stats align-left"
+             data-enter="67" data-leave="80" data-animation="stagger-up">
+      <div class="section-inner">
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-number" data-value="900" data-decimals="0">0</span>
+            <span class="stat-suffix">W</span>
+            <span class="stat-label">Peak motor power</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="48" data-decimals="0">0</span>
+            <span class="stat-suffix">oz</span>
+            <span class="stat-label">Glass pitcher capacity</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="5" data-decimals="0">0</span>
+            <span class="stat-suffix">speeds</span>
+            <span class="stat-label">Plus pulse function</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="10" data-decimals="0">0</span>
+            <span class="stat-suffix">yr</span>
+            <span class="stat-label">Limited warranty</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: CTA -->
+    <section class="scroll-section section-cta align-left"
+             data-enter="82" data-leave="98" data-animation="scale-up"
+             data-persist="true">
+      <div class="section-inner cta-inner">
+        <span class="section-label">MASTER SERIES</span>
+        <h2 class="section-heading">Elevate Your<br>Kitchen</h2>
+        <p class="section-body">Where professional power meets refined design.</p>
+        <a href="#" class="cta-button">Shop Now &mdash; $79.99</a>
+        <p class="section-note">Free shipping. 10-year warranty. 30-day returns.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- CDN Scripts (order matters) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

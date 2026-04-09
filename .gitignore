@@ -1,0 +1,21 @@
+# Large binaries (FFmpeg/FFprobe — install separately)
+scripts/ffmpeg.exe
+scripts/ffprobe.exe
+
+# Reference media (external learning materials, videos)
+reference/
+
+# Session/ephemeral logs
+pre-log.json
+post-log.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
